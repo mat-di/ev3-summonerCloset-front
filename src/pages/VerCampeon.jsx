@@ -3,7 +3,7 @@ import { Container, Spinner } from 'react-bootstrap';
 import { useParams, Link } from 'react-router-dom';
 import { SeccionSkins } from '../components/organisms/SeccionSkins';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
+const API_URL = import.meta.env.VITE_API_URL || 'https://summonercloset-api.onrender.com/api';
 const BASE_URL = import.meta.env.BASE_URL || '/';
 
 const conBaseUrl = (ruta) => {
@@ -72,7 +72,7 @@ export function VerCampeon() {
             <main className="flex-grow-1 py-5 text-center text-white">
                 <Container>
                     <p>{error || 'No se encontró el campeón.'}</p>
-                    <Link to="/campeones" className="btn btn-outline-warning">
+                    <Link to="/" className="btn btn-outline-warning">
                         Volver a campeones
                     </Link>
                 </Container>
