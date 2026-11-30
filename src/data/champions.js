@@ -1,4 +1,3 @@
-// Archivo generado automáticamente por generarChampions.js
 export const getChampions = () => ([
     {
         "id": "aatrox",
